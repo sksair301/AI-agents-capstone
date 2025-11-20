@@ -1,0 +1,73 @@
+# Core Google Cloud and AI Platform dependencies
+google-cloud-aiplatform[adk,agent_engines]>=1.111.0
+google-generativeai>=0.7.0
+google-cloud-logging>=3.10.0
+google-cloud-trace>=1.13.0
+google-cloud-monitoring>=2.21.0
+google-cloud-sql-connector>=1.0.0
+
+# Agent Development Kit (ADK) dependencies
+# Note: Some may be included in aiplatform[adk] but listed explicitly for clarity
+
+# MCP (Model Context Protocol) support
+# Note: MCP support is included in ADK, these are additional MCP servers
+anthropic>=0.18.0  # For MCP compatibility
+
+# Database and session management
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0
+alembic>=1.13.0  # Database migrations
+
+# Observability (OpenTelemetry)
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+opentelemetry-instrumentation>=0.41b0
+opentelemetry-exporter-gcp-trace>=1.6.0
+opentelemetry-exporter-gcp-monitoring>=1.6.0
+
+# Data processing and utilities
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0  # For learning analytics
+pydantic>=2.0.0  # Data validation
+
+# HTTP and API clients
+httpx>=0.25.0
+aiohttp>=3.9.0
+requests>=2.31.0
+
+# Testing and evaluation
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.1.0
+mypy>=1.7.0
+
+# Environment and configuration
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# Utilities
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# For knowledge base indexing and search
+faiss-cpu>=1.7.4  # Vector similarity search
+sentence-transformers>=2.2.0  # Text embeddings
+
+# Optional: For advanced features
+# langchain>=0.1.0  # If using LangChain integration
+# langsmith>=0.0.70  # For advanced observability
+
+# Production server (if deploying to Cloud Run directly)
+uvicorn[standard]>=0.24.0
+fastapi>=0.104.0
+gunicorn>=21.2.0
+
+# Development dependencies (optional, for local dev)
+ipython>=8.17.0
+jupyter>=1.0.0
+ipdb>=0.13.13
